@@ -1,0 +1,57 @@
+    body{
+        background-image: url(bat-brawl-stars.gif);
+        background-size:cover;
+        height:100vh;
+        font-family: Lilita One;
+        text-align:center;
+        margin: 0;
+    }
+    header{
+      height:15vh;
+    }
+    h1{
+        color:aqua;
+        background-color: blueviolet;
+    }
+    section{
+        color:green;
+        font-weight:bold;
+        
+    }
+    article{
+        color:maroon;
+      
+        font-weight:bold;
+        width:30vw;
+        height:30vh;
+        background-color: rgba(117, 201, 235, 0.5);
+    }
+    main{
+        display:flex;
+        align-items: center;
+        flex-direction: column;
+        height:80vh;
+        text-align: left;
+    }
+    a{
+        color:red;
+        text-decoration: none;
+        font-size: 30px;
+    }
+    footer{
+        height:5vh;
+        color:white;
+        background-color: rgb(255, 1, 1);
+    }
+    nav{
+        display: flex;
+        justify-content:space-between;
+    }
+    h2{
+        color:darkorange;
+    }
+    @media (max-width:900px ){
+ nav>a{
+    font-size:22px;
+ }
+}
